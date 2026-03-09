@@ -1,0 +1,12 @@
+@mixin respond-md {
+  @media (min-width: #{$break-md}) {
+    @content;
+  }
+}
+
+@mixin respond-lg {
+  @media (min-width: #{$break-lg}) {
+    @content;
+  }
+}
+

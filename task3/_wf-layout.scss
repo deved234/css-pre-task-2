@@ -1,55 +1,3 @@
-// SASS layout based on the provided wireframe
-
-$bg-page: #f3eed9;
-$bg-block: #d3c6a3;
-$bg-dark: #b2a27b;
-$text-dark: #3f3624;
-
-$break-md: 768px;
-$break-lg: 1024px;
-
-@mixin respond-md {
-  @media (min-width: #{$break-md}) {
-    @content;
-  }
-}
-
-@mixin respond-lg {
-  @media (min-width: #{$break-lg}) { 
-    @content;
-  }
-}
-
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  background: $bg-page;
-  color: $text-dark;
-}
-
-.wf-page {
-  min-height: 100vh;
-  padding: 1.5rem;
-}
-
-.wf-header {
-  text-align: center;
-  margin-bottom: 1rem;
-
-  h1 {
-    margin: 0;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: lowercase;
-  }
-}
-
 .wf-layout {
   display: grid;
   grid-template-columns: 1fr;
@@ -94,7 +42,7 @@ body {
   margin-bottom: 1.25rem;
 
   @include respond-lg {
-    display: none; 
+    display: none;
   }
 }
 

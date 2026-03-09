@@ -1,11 +1,4 @@
-// LESS mixin to generate Bootstrap-like columns for all breakpoints
-
-@grid-columns: 12;
-
-@breakpoint-sm: 576px;
-@breakpoint-md: 768px;
-@breakpoint-lg: 992px;
-@breakpoint-xl: 1200px;
+// mixins & structure for Task 2 grid
 
 .make-cols(@i) when (@i > 0) {
   .col-@{i} {
@@ -86,6 +79,4 @@
 
   .make-cols(@grid-columns);
 }
-
-.make-grid-columns();
 
