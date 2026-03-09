@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SASS Responsive Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <div class="card">
+        <div class="card-header">
+          <h1>Account Details</h1>
+          <p>Fill in your personal and account information.</p>
+        </div>
+
+        <form class="card-body responsive-form">
+          <div class="form-row">
+            <div class="form-field">
+              <label>First name</label>
+              <input type="text" />
+            </div>
+            <div class="form-field">
+              <label>Last name</label>
+              <input type="text" />
+            </div>
+            <div class="form-field">
+              <label>Email address</label>
+              <input type="email" />
+            </div>
+            <div class="form-field">
+              <label>Phone number</label>
+              <input type="tel" />
+            </div>
+            <div class="form-field">
+              <label>Country</label>
+              <select>
+                <option value="">Select…</option>
+                <option value="eg">Egypt</option>
+                <option value="sa">Saudi Arabia</option>
+                <option value="uae">UAE</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label>City</label>
+              <input type="text" />
+            </div>
+          </div>
+
+          <div class="form-footer">
+            <button type="button" class="btn btn-secondary">Cancel</button>
+            <button type="submit" class="btn btn-primary">Save changes</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

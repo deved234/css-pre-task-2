@@ -1,0 +1,91 @@
+// LESS mixin to generate Bootstrap-like columns for all breakpoints
+
+@grid-columns: 12;
+
+@breakpoint-sm: 576px;
+@breakpoint-md: 768px;
+@breakpoint-lg: 992px;
+@breakpoint-xl: 1200px;
+
+.make-cols(@i) when (@i > 0) {
+  .col-@{i} {
+    flex: 0 0 (@i * 100% / @grid-columns);
+    max-width: (@i * 100% / @grid-columns);
+  }
+
+  @media (min-width: @breakpoint-sm) {
+    .col-sm-@{i} {
+      flex: 0 0 (@i * 100% / @grid-columns);
+      max-width: (@i * 100% / @grid-columns);
+    }
+  }
+
+  @media (min-width: @breakpoint-md) {
+    .col-md-@{i} {
+      flex: 0 0 (@i * 100% / @grid-columns);
+      max-width: (@i * 100% / @grid-columns);
+    }
+  }
+
+  @media (min-width: @breakpoint-lg) {
+    .col-lg-@{i} {
+      flex: 0 0 (@i * 100% / @grid-columns);
+      max-width: (@i * 100% / @grid-columns);
+    }
+  }
+
+  @media (min-width: @breakpoint-xl) {
+    .col-xl-@{i} {
+      flex: 0 0 (@i * 100% / @grid-columns);
+      max-width: (@i * 100% / @grid-columns);
+    }
+  }
+
+  .make-cols(@i - 1);
+}
+
+.make-grid-columns() {
+  .row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: -0.75rem;
+    margin-left: -0.75rem;
+
+    > [class^="col-"],
+    > [class*=" col-"] {
+      padding-right: 0.75rem;
+      padding-left: 0.75rem;
+      box-sizing: border-box;
+    }
+  }
+
+  .container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 1rem;
+  }
+
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #f3f4f6;
+  }
+
+  h1 {
+    margin-top: 0;
+  }
+
+  .demo-box {
+    background: #2563eb;
+    color: #ffffff;
+    text-align: center;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 0.5rem;
+  }
+
+  .make-cols(@grid-columns);
+}
+
+.make-grid-columns();
+
